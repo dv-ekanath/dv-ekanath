@@ -17,7 +17,7 @@
 ## 🚀 Projects
 🔹 **Emotional Volatility Analyzer for Crypto Communities**  
 - Analyzes Reddit & Twitter data to detect emotional shifts  
-- Tech: Kafka, Spark, NLP, CoinMarketCap API  
+- Tech: CoinMarketCap API, Tansformer  
 
 ---
 
